@@ -1,0 +1,36 @@
+/* Harbor Lights Cup — page chrome only; the game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #101623;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f4f1e6;
+}
+
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #274b63;
+  outline: none;
+  cursor: crosshair;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -1,0 +1,3 @@
+session_start: 2026-12-07T16:07:35Z
+token: builder-soccer-20261207-a7f3c9e2-51d4
+agent: builder for best-soccer-game-20261207-1600
